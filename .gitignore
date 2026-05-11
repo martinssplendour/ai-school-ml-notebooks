@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/raw/
+data/processed/
+*.csv
+*.rar
+*.zip
+*.mp4
+*.pptx
+*.pptm
+.DS_Store
